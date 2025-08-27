@@ -1,0 +1,228 @@
+
+body { font-family: Segoe UI Variable Small Semibol; margin: 0; background: #F0E68C; color: #333; }
+h1, h2 { color: #4e342e; }
+a { text-decoration: none; }
+section { padding: 40px 20px; }
+section { font-family: Segoe UI Variable Small Semibol; margin: 0; background: #F0E68C; color: #333; }
+
+
+header {
+  background: #CD853F; color: white;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 30px;
+}
+nav a { margin: 0 10px; color: null; font-weight: bold; }
+nav a:hover { color: #ffcc80; }
+
+.fondo {
+  background-size: cover;       /* Ajusta la imagen para que cubra toda la pantalla */
+  background-position: center;  /* Centra la imagen */
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+
+.hero h2 { font-size: 48px; margin-bottom: 10px; 
+font-family: Rounded ; margin: 0; color: #333;
+}
+
+.hero .btn {
+  background: #ffcc80; color: #4e342e; padding: 10px 20px;
+  border-radius: 5px; font-weight: bold;
+}
+.hero .btn:hover { background: #ffe0b2; }
+
+/* ====== MENÚ ====== */
+.menu .items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.imagen5 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.imagen5:hover {
+transform: scale(1.05);
+}
+
+.imagen6 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.imagen6:hover {
+transform: scale(1.05);
+}
+
+.imagen7 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.imagen7:hover {
+transform: scale(1.05);
+}
+
+.imagen8 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.imagen8:hover {
+transform: scale(1.05);
+}
+
+.ima9 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima9:hover {
+transform: scale(1.05);
+}
+
+.ima10 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima10:hover {
+transform: scale(1.05);
+}
+
+.ima11 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima11:hover {
+transform: scale(1.05);
+}
+
+.ima12 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima12:hover {
+transform: scale(1.05);
+}
+
+.ima13 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima13:hover {
+transform: scale(1.05);
+}
+
+.ima14 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima14:hover {
+transform: scale(1.05);
+}
+
+.ima15 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima15:hover {
+transform: scale(1.05);
+}
+
+.ima16 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+transition: transform 0.2s;
+}
+.ima16:hover {
+transform: scale(1.05);
+}
+
+.item {
+  background: #f8f1e4; padding: 20px; border-radius: 10px;
+  text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.item img { max-width: 100%; border-radius: 10px; }
+
+/* ====== ACERCA ====== */
+
+h3.
+color: #4e342e;
+{ text-decoration: none; }
+section { padding: 40px 20px; }
+
+.acerca img { max-width: 100%; margin-top: 20px; border-radius: 10px; }
+
+.imagen4 {
+width:500px;
+border: 5px solid #000;
+border-radius: 15px;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0,5);
+}
+
+/* ====== UBICACIÓN ====== */
+
+h2.
+color: #4e342e;
+{ text-decoration: none; }
+section { padding: 40px 20px; }
+
+/* ====== CONTACTO ====== */
+.contacto form {
+  max-width: 400px; margin: auto;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.contacto input, .contacto textarea, .contacto button {
+  padding: 10px; border-radius: 5px; border: none;
+}
+.contacto button {
+  background: #6d4c41; color: white; cursor: pointer;
+}
+.contacto button:hover { background: #5d4037; }
+#respuesta { text-align: center; font-weight: bold; margin-top: 10px; }
+
+/* ====== PROMO ====== */
+.promo { background: #e0c097; text-align: center; }
+.redes a { margin: 0 5px; font-weight: bold; color: #4e342e; }
+
+/* ====== FOOTER ====== */
+footer { background: #4e342e; color: white; text-align: center; padding: 15px; }
